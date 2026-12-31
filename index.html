@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAHI'S SPECIAL WORLD 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hind Siliguri',sans-serif;background:radial-gradient(circle at top,#492044,#170b20 65%);color:white;min-height:100vh;padding:20px;display:flex;justify-content:center;align-items:center}
+.card{width:100%;max-width:600px;padding:30px 22px;text-align:center;background:#ffffff10;border:1px solid #ffffff30;border-radius:25px;box-shadow:0 15px 50px #0006;backdrop-filter:blur(15px)}
+h1{color:#ffb5d1;font-size:34px;margin:15px 0}h2{color:#ffb5d1;margin:15px 0}p{line-height:2;color:#f4ddea;margin:15px 0}
+.icon{font-size:65px}
+button{background:linear-gradient(120deg,#ff72a9,#b48aff);color:#36102d;border:0;border-radius:30px;padding:13px 25px;font-size:16px;font-weight:bold;font-family:inherit;margin-top:20px;cursor:pointer}
+input{padding:13px;border-radius:25px;border:0;text-align:center;font-size:16px;width:80%;margin-top:15px}
+.page{display:none;animation:show .6s}.page.active{display:block}
+@keyframes show{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.letter{background:#fff0f6;color:#54223f;padding:22px;border-radius:18px;text-align:left;line-height:2.1;white-space:pre-line;margin-top:20px}
+.letter strong{color:#c02c75}
+.flow{position:fixed;bottom:-30px;animation:up 7s linear forwards;pointer-events:none}
+@keyframes up{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+footer{margin-top:30px;color:#e5bdd7;font-size:13px}
+</style>
+</head>
+<body>
+<div class="card">
+<div id="page0" class="page active">
+<div class="icon">💗</div><h1>MAHI'S SPECIAL WORLD</h1>
+<p>শুধু মাহির জন্য তৈরি একটি ছোট্ট ভালোবাসার উপহার।</p>
+<p>প্রবেশ করতে পাসওয়ার্ড লিখো</p>
+<input id="password" type="password" placeholder="Enter Password">
+<br><button onclick="unlock()">Open My Gift 💝</button>
+<p style="font-size:12px">Password: Love</p>
+</div>
+<div id="page1" class="page">
+<div class="icon">🌸</div><h1>Welcome, Mahi! 💖</h1>
+<p>এই ছোট্ট পৃথিবীটা শুধু তোমার জন্য। তোমার হাসি সবসময় এমনই সুন্দর থাকুক।</p>
+<button onclick="next(2)">একটা চিঠি পড়ো 💌</button>
+</div>
+<div id="page2" class="page">
+<div class="icon">💌</div><h1>প্রিয় মাহি</h1>
+<div class="letter">তোমার জন্য এই ছোট্ট আয়োজন।
+
+জীবনের প্রতিটি দিন তোমার জন্য বয়ে আনুক আনন্দ, শান্তি আর অসংখ্য সুন্দর মুহূর্ত।
+
+সবসময় হাসিখুশি থেকো। তোমার প্রতিটি স্বপ্ন পূরণ হোক।
+
+অনেক অনেক ভালোবাসা ও শুভকামনা। ❤️</div>
+<button onclick="next(3)">পরের উপহার 🎁</button>
+</div>
+<div id="page3" class="page">
+<div class="icon">🎂</div><h1>Happy Birthday, Mahi!</h1>
+<p>আজকের দিনটা হোক তোমার মতোই সুন্দর, রঙিন আর মিষ্টি।</p>
+<div class="icon">🌷💗🌷</div>
+<button onclick="next(4)">আরেকটি চিঠি পড়ো 💗</button>
+</div>
+<div id="page4" class="page">
+<div class="icon">❤️</div><h2>কিছু মনের কথা</h2>
+<div class="letter">তুমি যদি আমার প্রতি ভালোবাসা হারিয়ে ফেলো, কিংবা আমাকে বিরক্তিকর মনে হয়, তাহলে নির্দ্বিধায় বলে দিও। আমি সরে যাব।
+
+তুমি পৃথিবীতে এসেছো খুশি থাকার জন্য, আমার কারণে কষ্ট পাওয়ার জন্য নয়। তুমি ভালো থাকলে, খুশি থাকলে আমিও খুশি।
+
+তোমার হাসির জন্য, তোমার শান্তির জন্য প্রয়োজনে নিজেকে দূরে সরিয়ে নিতেও রাজি আছি।
+
+আমাকে নিয়ে চিন্তা করতে হবে না। একা ছিলাম, মাঝখানে আর একা ছিলাম না, হয়তো আবার একা হয়ে যাব। সমস্যা নেই。
+
+<strong>শুধু চাই, তুমি ভালো থেকো। ❤️</strong></div>
+<button onclick="next(5)">শেষ উপহার দেখো ✨</button>
+</div>
+<div id="page5" class="page">
+<div class="icon">🎁</div><h1>One Wish for You</h1>
+<p>চোখ বন্ধ করে একটি ইচ্ছা করো। তোমার জীবনে সুখ, ভালোবাসা আর সাফল্য ছড়িয়ে পড়ুক।</p>
+<div class="icon">🌷💖🌷</div>
+<h2>Stay Happy, Mahi! ❤️</h2><p>With love, always. ❤️</p>
+<button onclick="next(0)">আবার শুরু করো ↻</button>
+</div>
+<footer>Made with ❤️ for MAHI</footer>
+</div>
+<script>
+function next(number){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById('page'+number).classList.add('active');
+hearts();window.scrollTo({top:0,behavior:'smooth'});
+}
+function unlock(){
+let pass=document.getElementById('password').value;
+if(pass==="Love"){next(1)}else{alert("ভুল Password! আবার চেষ্টা করো।")}
+}
+document.getElementById('password').addEventListener('keydown',function(e){if(e.key==="Enter")unlock()});
+function hearts(){
+let symbols=["❤️","💕","🌸","✨","💗"];
+for(let i=0;i<12;i++){
+let h=document.createElement("span");h.className="flow";
+h.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];
+h.style.left=Math.random()*100+"vw";h.style.fontSize="22px";
+document.body.appendChild(h);setTimeout(()=>h.remove(),7500);
+}
+}
+</script>
+</body>
+</html>
